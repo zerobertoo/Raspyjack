@@ -1,0 +1,10 @@
+# on the device, RaspyJack is closed
+$ grep WEBUI_MODE /root/Raspyjack/gui_conf.json
+"WEBUI_MODE": "off"
+$ systemctl is-active raspyjack-device raspyjack-webui caddy
+inactive
+inactive
+inactive
+# from another machine on the LAN
+$ curl -s -o /dev/null -w "%{http_code}" http://<device-ip>:8080/
+000
