@@ -1,0 +1,15 @@
+== apply with-app (app stopped)
+WebUI services mode: with-app
+after apply, app stopped | app=inactive raspyjack-device=inactive raspyjack-webui=inactive caddy=inactive
+disabled disabled disabled 
+== start the app
+app started | app=active raspyjack-device=active raspyjack-webui=active caddy=active
+== kill -9 the app (Restart=on-failure should bring it back)
+1s after kill | app=activating raspyjack-device=inactive raspyjack-webui=inactive caddy=inactive
+9s after kill | app=active raspyjack-device=active raspyjack-webui=active caddy=active
+== stop the app
+app stopped | app=inactive raspyjack-device=inactive raspyjack-webui=inactive caddy=inactive
+== cleanup
+WebUI services mode: always
+restored always | app=inactive raspyjack-device=active raspyjack-webui=active caddy=active
+ls: cannot access '/etc/systemd/system/*.service.d/mode.conf': No such file or directory
