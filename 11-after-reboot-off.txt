@@ -1,0 +1,8 @@
+boot_id: 39fb4661 | up 1 minute
+raspyjack-device=inactive/disabled
+raspyjack-webui=inactive/disabled
+caddy=inactive/disabled
+raspyjack-caddy-autoconfig=inactive/disabled
+portas 8080/8765/443 abertas: 0
+APPLaunch: 2
+    "WEBUI_MODE": "off"

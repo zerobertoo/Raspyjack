@@ -1,0 +1,10 @@
+== app ABERTO, modo always: de fora
+  8080=200 443=200 8765=True
+== WEBUI_MODE=off no gui_conf.json + set_webui_mode.sh (sem argumento)
+WEBUI_MODE = off | chaves: 6
+WebUI services mode: off
+  raspyjack-device=inactive/disabled
+  raspyjack-webui=inactive/disabled
+  caddy=inactive/disabled
+== app ABERTO, modo off: de fora
+  8080=000 443=000 8765=False

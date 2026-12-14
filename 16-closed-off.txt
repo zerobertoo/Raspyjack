@@ -1,0 +1,2 @@
+== app FECHADO, modo off: de fora
+  8080=000 443=000 8765=False

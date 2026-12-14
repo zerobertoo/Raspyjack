@@ -1,0 +1,15 @@
+== log do dpkg:
+(Reading database ... 148777 files and directories currently installed.)
+Preparing to unpack /tmp/rj.deb ...
+Unpacking raspyjack (0.1.6-raspyjack2) over (0.1.6-raspyjack2) ...
+Setting up raspyjack (0.1.6-raspyjack2) ...
+WebUI services mode: off
+== vigia: linhas=930 | caddy ativo=0 | webui ativo=0 | device ativo=0 | 8080 aberta=0
+14:10:02 caddy=inactive webui=inactive device=inactive 8080=0
+14:28:39 caddy=inactive webui=inactive device=inactive 8080=0
+== estado final:
+raspyjack-device=inactive/disabled
+raspyjack-webui=inactive/disabled
+caddy=inactive/disabled
+raspyjack-caddy-autoconfig=inactive/disabled
+    "WEBUI_MODE": "off"
