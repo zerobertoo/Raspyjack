@@ -1,2 +1,2 @@
-== app FECHADO, modo off: de fora
+== app CLOSED, mode off: from another machine on the LAN
   8080=000 443=000 8765=False

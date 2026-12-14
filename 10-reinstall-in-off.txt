@@ -1,17 +1,17 @@
-== log do dpkg:
+== dpkg log (package reinstalled with WEBUI_MODE=off, before the fix)
 (Reading database ... 148777 files and directories currently installed.)
 Preparing to unpack /tmp/rj.deb ...
 Unpacking raspyjack (0.1.6-raspyjack2) over (0.1.6-raspyjack2) ...
 Setting up raspyjack (0.1.6-raspyjack2) ...
 WebUI services mode: off
-== vigia: linhas=512
-linhas com caddy ativo: 2
-linhas com webui ativo: 0
-linhas com 8080 aberto: 0
-primeira/ultima:
+== 1 Hz sampler: lines=512
+lines with caddy active: 2
+lines with webui active: 0
+lines with port 8080 open: 0
+first/last:
 13:44:37 caddy=inactive webui=inactive device=inactive 8080=0
 13:55:10 caddy=inactive webui=inactive device=inactive 8080=0
-== estado final:
+== final state:
 raspyjack-device=inactive/disabled
 raspyjack-webui=inactive/disabled
 caddy=inactive/disabled
